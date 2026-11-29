@@ -1,0 +1,16 @@
+Company,TypeName,Inches,Ram,Memory,Price_euros
+Dell,Notebook,15.6,4GB,500GB HDD,380
+Dell,Notebook,15.6,8GB,256GB SSD,650
+Dell,Gaming,15.6,16GB,256GB SSD +  1TB HDD,1350
+HP,Notebook,15.6,4GB,256GB SSD,420
+HP,Ultrabook,14.0,8GB,256GB SSD,1050
+HP,Workstation,15.6,16GB,512GB SSD,2100
+Lenovo,Netbook,11.6,2GB,32GB Flash Storage,210
+Lenovo,2 in 1 Convertible,14.0,8GB,256GB SSD,920
+Lenovo,Gaming,15.6,16GB,512GB SSD,1400
+Asus,Notebook,15.6,8GB,1TB HDD,600
+Asus,Gaming,17.3,32GB,512GB SSD +  1TB HDD,2400
+Acer,Notebook,15.6,4GB,500GB HDD,350
+Acer,Ultrabook,13.3,8GB,256GB SSD,800
+Apple,Ultrabook,13.3,8GB,128GB SSD,1200
+Apple,Ultrabook,15.4,16GB,512GB SSD,2500
